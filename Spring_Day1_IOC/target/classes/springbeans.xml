@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+        "http://www.springframework.org/dtd/spring-beans-2.0.dtd">
+
+<beans>
+
+
+<bean id="e" class="com.entity.Employee">
+ <property name="id" value="101"></property>
+<property name="name" value="Zoya"></property>
+<property name="city" value="Latur"></property>
+<property name="email" value="zoya@gmail.com"></property>
+
+  <constructor-arg index="0" value="111"></constructor-arg>
+<constructor-arg index="1" value="Rahul"></constructor-arg>
+<constructor-arg index="2" value="Pune"></constructor-arg>
+<constructor-arg index="3" value="rahul@gmail.com"></constructor-arg>
+
+</bean>
+
+</beans>
